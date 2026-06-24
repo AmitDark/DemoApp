@@ -1,0 +1,14 @@
+{
+  "name": "procureflow",
+  "displayName": "ProcureFlow Mobile",
+  "version": "1.0.0",
+  "description": "Enterprise procurement and employee self-service platform with WalkMe Mobile SDK integration",
+  "author": "Enterprise Solutions",
+  "license": "UNLICENSED",
+  "expo": {
+    "plugins": [
+      "@react-native-firebase/app",
+      "@react-native-firebase/messaging"
+    ]
+  }
+}
